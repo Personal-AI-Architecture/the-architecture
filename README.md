@@ -11,7 +11,7 @@ We will soon rely on personal AI systems in every area of our lives. We should o
 </p>
 
 <p align="center">
-  <a href="https://personalaiarchitecture.org">Website</a> · <a href="ROADMAP.md">Roadmap</a> · <a href="#language-templates">Language templates</a> · <a href="https://community.braindrive.ai/c/personal-ai-architecture/39">Forum</a>
+  <a href="https://personalaiarchitecture.org">Website</a> · <a href="ROADMAP.md">Roadmap</a> · <a href="#language-templates">Language templates</a> · <a href="https://github.com/Personal-AI-Architecture/the-architecture/discussions">Forum</a>
 </p>
 
 ## What this is
@@ -85,7 +85,7 @@ python3 conformance/runner.py
 
 ## Built on PAA
 
-[BrainDrive](https://braindrive.ai) is a personal AI assistant you own and control, built on all four PAA components by the team that wrote this architecture. Built something on PAA? [Share it on the forum](https://community.braindrive.ai/c/personal-ai-architecture/39).
+[BrainDrive](https://braindrive.ai) is a personal AI assistant you own and control, built on all four PAA components by the team that wrote this architecture. Built something on PAA? [Share it on the forum](https://github.com/Personal-AI-Architecture/the-architecture/discussions).
 
 ## Contributing
 

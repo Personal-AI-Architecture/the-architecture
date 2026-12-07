@@ -14,7 +14,7 @@ Rebuilding an open, user-owned AI network filters down across three layers:
 
 ### How Open Standards Move Through PAA
 
-- **Explore & debate candidate open standards** → [PAA Community Forum](https://community.braindrive.ai/c/personal-ai-architecture/39) *(open standards research, protocol comparisons, and flagging better emerging open protocols)*.
+- **Explore & debate candidate open standards** → [PAA Community Forum](https://github.com/Personal-AI-Architecture/the-architecture/discussions) *(open standards research, protocol comparisons, and flagging better emerging open protocols)*.
 - **Prove in working code** → BrainDrive and other independent PAA implementations test candidate open standards in practice and report findings back to the forum.
 - **Graduate into the blueprint** → Once proven, PAA documents only the **user-owned adapter pattern and conformance boundary** in this repo—keeping the blueprint small and high-signal.
 
@@ -125,7 +125,7 @@ Rebuilding an open, user-owned AI network filters down across three layers:
 The open network is the project—and no single team has all the answers.
 
 - **Point your AI at this repo and roadmap** and tell us where our blueprint boundaries are wrong, what open standards or lock-in risks we missed, or what order you would change.
-- **Join the community & open standards research:** [personalaiarchitecture.org](https://personalaiarchitecture.org) · [PAA Community Forum](https://community.braindrive.ai/c/personal-ai-architecture/39)
+- **Join the community & open standards research:** [personalaiarchitecture.org](https://personalaiarchitecture.org) · [PAA Community Forum](https://github.com/Personal-AI-Architecture/the-architecture/discussions)
 - **Explore the v1.0 blueprint:** [Architecture Overview](architecture/overview.md) · [Contracts](contracts/) · [Conformance Checks](conformance/) · [Language Templates](README.md#language-templates) · [Contributing Guide](CONTRIBUTING.md)
 - **See the first reference implementation's concrete product roadmap:** [BrainDrive Roadmap](https://github.com/BrainDriveAI/BrainDrive/blob/main/ROADMAP.md)
 
