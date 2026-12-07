@@ -11,7 +11,7 @@ We will soon rely on personal AI systems in every area of our lives. We should o
 </p>
 
 <p align="center">
-  <a href="https://personalaiarchitecture.org">Website</a> · <a href="#language-templates">Language templates</a> · <a href="https://community.braindrive.ai/c/personal-ai-architecture/39">Forum</a>
+  <a href="https://personalaiarchitecture.org">Website</a> · <a href="ROADMAP.md">Roadmap</a> · <a href="#language-templates">Language templates</a> · <a href="https://community.braindrive.ai/c/personal-ai-architecture/39">Forum</a>
 </p>
 
 ## What this is
@@ -61,6 +61,7 @@ Four components and two APIs:
 | I want to... | Start here |
 |--------------|------------|
 | Understand the architecture | [Architecture overview](architecture/overview.md) |
+| See where PAA is headed | [Blueprint roadmap](ROADMAP.md) (five phases, open questions, and how open standards move through PAA) |
 | Look up an unfamiliar term | [Decision glossary](maintainers/decision-glossary.md) |
 | Build from a tested starter | [Choose a language template](#language-templates) ([current-main status](maintainers/template-readiness-2026-10-23-followup.md)) |
 | Build with an AI coding agent | [AGENT.md](AGENT.md), the [architecture](architecture/) and a [language template](https://github.com/Personal-AI-Architecture) |
