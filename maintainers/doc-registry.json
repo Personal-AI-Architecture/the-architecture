@@ -244,6 +244,13 @@
       "depends_on": ["architecture/overview.md"]
     },
     {
+      "path": "ROADMAP.md",
+      "covers": [],
+      "tier": 3,
+      "update_trigger": "manual",
+      "depends_on": ["architecture/overview.md"]
+    },
+    {
       "path": "AGENT.md",
       "covers": [],
       "tier": 3,
