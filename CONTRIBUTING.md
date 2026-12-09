@@ -45,7 +45,7 @@ OpenAPI document, including local references.
 ## Discussion and Feedback
 
 - **Issues** — [GitHub Issues](https://github.com/Personal-AI-Architecture/the-architecture/issues)
-- **Forum** — [BrainDrive Community: Personal AI Architecture](https://community.braindrive.ai/c/personal-ai-architecture/39)
+- **Discussions** — [GitHub Discussions](https://github.com/Personal-AI-Architecture/the-architecture/discussions)
 
 ## License
 
