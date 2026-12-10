@@ -23,17 +23,17 @@ Not an app, and not a framework you install. A blueprint, plus a starter kit to 
 - **Contracts** ([`contracts/`](contracts/)): the interoperable OpenAPI and JSON Schema shapes, plus canonical examples. Adapters translate other formats at the PAA boundary.
 - **Conformance** ([`conformance/`](conformance/)): language-neutral checks and [proof routes by criterion](conformance/acceptance-criteria.md). Pin the specification revision and record what passed, failed or still needs proof.
 - **Outside adapters:** D201 requires an owned adapter, including a pass-through, for each active outside provider, foreign client format and external tool source. Native Gateway API clients and owner-controlled internal boundaries need no extra adapter; [ARCH-23](conformance/arch-tests.md#arch-23-outside-connections-cross-owned-adapters) states the check.
-- **Language templates:** starting points in TypeScript, Python, Go, Rust and Java that pass the [shared conformance validator](https://github.com/Personal-AI-Architecture/paa-conformance-validator) and native checks. Check each template's `paa.lock.json` against the latest release ([`v1.1`](https://github.com/Personal-AI-Architecture/the-architecture/releases/tag/v1.1)) before starting a new build; see [template readiness](maintainers/template-readiness-2026-10-23-followup.md) for exact verified commits and limits.
+- **Language templates:** active development focuses on **[ts-architecture-template](https://github.com/Personal-AI-Architecture/ts-architecture-template)** (TypeScript reference starter) with earlier v1.0 starters in Python, Go, Rust and Java, all passing the [shared conformance validator](https://github.com/Personal-AI-Architecture/paa-conformance-validator) and native checks. Check each template's `paa.lock.json` against the latest release ([`v1.1`](https://github.com/Personal-AI-Architecture/the-architecture/releases/tag/v1.1)) before starting a new build; see [template readiness](maintainers/template-readiness-2026-10-23-followup.md) for exact verified commits and limits.
 
 ### Language templates
 
-| Language | Starter |
-| --- | --- |
-| TypeScript | [ts-architecture-template](https://github.com/Personal-AI-Architecture/ts-architecture-template) |
-| Python | [python-architecture-template](https://github.com/Personal-AI-Architecture/python-architecture-template) |
-| Go | [go-architecture-template](https://github.com/Personal-AI-Architecture/go-architecture-template) |
-| Rust | [rust-architecture-template](https://github.com/Personal-AI-Architecture/rust-architecture-template) |
-| Java | [java-architecture-template](https://github.com/Personal-AI-Architecture/java-architecture-template) |
+| Language | Starter | Status |
+| --- | --- | --- |
+| TypeScript | [ts-architecture-template](https://github.com/Personal-AI-Architecture/ts-architecture-template) | **Active reference template** |
+| Python | [python-architecture-template](https://github.com/Personal-AI-Architecture/python-architecture-template) | v1.0 starter (community / paused) |
+| Go | [go-architecture-template](https://github.com/Personal-AI-Architecture/go-architecture-template) | v1.0 starter (community / paused) |
+| Rust | [rust-architecture-template](https://github.com/Personal-AI-Architecture/rust-architecture-template) | v1.0 starter (community / paused) |
+| Java | [java-architecture-template](https://github.com/Personal-AI-Architecture/java-architecture-template) | v1.0 starter (community / paused) |
 
 These are implementation starters, not qualified products. Each repository names the paths its tests exercise and the work needed for a complete deployment. Check its pin against PAA main before starting a new build.
 
@@ -66,7 +66,7 @@ Four components and two APIs:
 | Look up an unfamiliar term | [Decision glossary](maintainers/decision-glossary.md) |
 | Build from a tested starter | [Choose a language template](#language-templates) ([current-main status](maintainers/template-readiness-2026-10-23-followup.md)) |
 | Follow a worked example | [chat-with-my-docs-example](https://github.com/Personal-AI-Architecture/chat-with-my-docs-example) (end-to-end local build on the TypeScript starter) |
-| Build with an AI coding agent | [AGENT.md](AGENT.md), the [architecture](architecture/) and a [language template](https://github.com/Personal-AI-Architecture) |
+| Build with an AI coding agent | [AGENT.md](AGENT.md), [ts-architecture-template/AGENT.md](https://github.com/Personal-AI-Architecture/ts-architecture-template/blob/main/AGENT.md), and the [5-step agent prompt workflow](https://github.com/Personal-AI-Architecture/ts-architecture-template/blob/main/prompts/README.md) |
 | Build one component | Its [architecture spec](architecture/), [contracts](contracts/) and [conformance checks](conformance/) |
 | See what every system must promise | [Product spec](spec/personal-ai-architecture-spec.md) |
 | Check my system conforms | [Conformance guide](conformance/) |
