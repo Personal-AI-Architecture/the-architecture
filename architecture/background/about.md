@@ -1,4 +1,4 @@
-# About Us
+# About
 
 We're on a mission to build a superior user-owned alternative to Big Tech AI systems so the power of AI belongs not to a small number of Big Tech companies, but to the people.
 
@@ -21,7 +21,7 @@ BrainDrive is built on this architecture. We share what we learn as we go, and h
 This architecture shouldn't be finished by one team.
 
 - **[Start with the README](https://github.com/Personal-AI-Architecture/the-architecture#readme)** — what's in the repo and where to go next
-- **[Discuss](https://community.braindrive.ai/c/personal-ai-architecture/39)** — join the forum
+- **[Discuss](https://github.com/Personal-AI-Architecture/the-architecture/discussions)** — join GitHub Discussions
 - **[Report issues](https://github.com/Personal-AI-Architecture/the-architecture/issues)** — help us improve
 - **[Build on it](https://github.com/Personal-AI-Architecture/the-architecture)** — MIT-licensed, build whatever you want
 - **[Contribute](https://github.com/Personal-AI-Architecture/the-architecture/blob/main/CONTRIBUTING.md)** — ideas, feedback, code
