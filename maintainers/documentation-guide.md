@@ -16,7 +16,7 @@ is the platform and why components, models, clients and tools remain swappable.
    relevant component spec in [`architecture/`](../architecture/).
 2. Read the exact API and data shapes in [`contracts/`](../contracts/).
    `contracts/` wins if a prose example or template disagrees with it.
-3. Start from a language template: [TypeScript](https://github.com/Personal-AI-Architecture/ts-architecture-template), [Python](https://github.com/Personal-AI-Architecture/python-architecture-template), [Go](https://github.com/Personal-AI-Architecture/go-architecture-template), [Rust](https://github.com/Personal-AI-Architecture/rust-architecture-template), or [Java](https://github.com/Personal-AI-Architecture/java-architecture-template). Each template owns its language-specific implementation guidance and checks.
+3. Start from the [TypeScript reference template](https://github.com/Personal-AI-Architecture/ts-architecture-template), which owns its language-specific implementation guidance and checks.
 4. Run the template's checks and the applicable [conformance](../conformance/README.md)
    scenarios. Compare its pinned contract source with the current architecture
    before claiming current conformance.

@@ -6,7 +6,7 @@ Each test has an ID, description, pass/fail criteria, and maps to a specific arc
 
 ## How to Use
 
-1. Implement the architecture (or start from the [TypeScript](https://github.com/Personal-AI-Architecture/ts-architecture-template), [Python](https://github.com/Personal-AI-Architecture/python-architecture-template), [Go](https://github.com/Personal-AI-Architecture/go-architecture-template), [Rust](https://github.com/Personal-AI-Architecture/rust-architecture-template) or [Java](https://github.com/Personal-AI-Architecture/java-architecture-template) template)
+1. Implement the architecture (or start from the [TypeScript](https://github.com/Personal-AI-Architecture/ts-architecture-template) template)
 2. Run each test category below against your implementation
 3. Record each criterion as passed, failed or without proof (AC-16.4). Use the [acceptance trace](acceptance-criteria.md) for the proof routes and apply implementation-scoped criteria to the product.
 
