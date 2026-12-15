@@ -19,7 +19,7 @@ We will soon rely on personal AI systems in every area of our lives. We should o
 Not an app, and not a framework you install. A blueprint, plus a starter kit to build from.
 
 - **The specification** ([`personal-ai-architecture-spec.md`](spec/personal-ai-architecture-spec.md)): what every PAA system must promise, including product stories, with [known gaps](spec/personal-ai-architecture-gaps.md) tracked separately.
-- **The architecture** ([`overview.md`](architecture/overview.md)): how the system works, its principles, decisions, component specifications, and explanatory background.
+- **The architecture** ([`overview.md`](architecture/overview.md)): how a PAA-conformant system works, its principles, decisions, component specifications, and explanatory background.
 - **Contracts** ([`contracts/`](contracts/)): the interoperable OpenAPI and JSON Schema shapes, plus canonical examples. Adapters translate other formats at the PAA boundary.
 - **Conformance** ([`conformance/`](conformance/)): language-neutral checks and [proof routes by criterion](conformance/acceptance-criteria.md). Pin the specification revision and record what passed, failed or still needs proof.
 - **Outside adapters:** D201 requires an owned adapter, including a pass-through, for each active outside provider, foreign client format and external tool source. Native Gateway API clients and owner-controlled internal boundaries need no extra adapter; [ARCH-23](conformance/arch-tests.md#arch-23-outside-connections-cross-owned-adapters) states the check.
@@ -35,13 +35,13 @@ Earlier Python, Go, Rust, and Java v1.0 starters are currently paused/private wh
 
 Want to see a full worked example first? See [chat-with-my-docs-example](https://github.com/Personal-AI-Architecture/chat-with-my-docs-example) for an end-to-end local app built on the TypeScript template (with recorded interview, spec, build plan, source, and walkthrough). Historical v1.0 release verification notes live in [template readiness](maintainers/template-readiness-2026-10-23-followup.md).
 
-## How it works
+## How a PAA system works
 
 <p align="center">
   <img src="assets/readme-how-it-works.svg" alt="Interfaces connect through the Gateway API to the Gateway, which hands off to the Agent Loop. The Agent Loop calls models through the Model API and reaches Your Memory and other tools through tools. Auth checks every request." width="900">
 </p>
 
-Four components and two APIs:
+Every system built on this blueprint separates into four components and two APIs:
 
 | Part | What it does |
 |------|--------------|
@@ -83,7 +83,7 @@ python3 conformance/runner.py
 
 ## Built on PAA
 
-[BrainDrive](https://braindrive.ai) is a personal AI assistant you own and control, built on all four PAA components by the team that wrote this architecture. Built something on PAA? [Share it in Discussions](https://github.com/Personal-AI-Architecture/the-architecture/discussions).
+[BrainDrive](https://github.com/BrainDriveAI/BrainDrive) ([braindrive.ai](https://www.braindrive.ai)) is an MIT-licensed personal AI system (currently in Developer Beta, extensible with Agent Plugins 1.0) built following this blueprint by the team that wrote it. Built something on PAA? [Share it in Discussions](https://github.com/Personal-AI-Architecture/the-architecture/discussions).
 
 ## Contributing
 

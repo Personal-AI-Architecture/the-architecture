@@ -22,7 +22,7 @@ It does this in four ways:
 
 - **Your Memory is separate** from the rest of the system, so you can move it between systems.
 - **Everything else is decoupled,** so you can swap any part without affecting the others.
-- **The system stays simple:** 4 components and 2 APIs, small enough to run on an average laptop.
+- **Systems built on it stay simple:** 4 components and 2 APIs, small enough to run on an average laptop.
 - **New abilities come from tools,** not new components.
 
 The architecture defines outcomes. Its contracts are the recommended interoperable default. Implementations using other technologies or formats translate at the boundary through adapters.
@@ -31,7 +31,7 @@ The Personal AI Architecture is simple enough for an individual to follow, so th
 
 Get started building today with our free [TypeScript template](https://github.com/Personal-AI-Architecture/ts-architecture-template), or keep reading for the full overview.
 
-## How it works, in six steps
+## How a PAA system works, in six steps
 
 ### 1. Make Your Memory the platform
 
@@ -102,13 +102,13 @@ Two things must stay true for Your Memory to remain under your control:
 
 That lets you use any model, interface or tool without losing control of Your Memory. Five [architecture principles](./principles.md) make sure these two things always stay true.
 
-And it all runs on hardware you control, such as a laptop, desktop or home server. It works fully offline and needs no cloud service. Cloud models, hosting and remote access are choices you can add, not things the system needs. See [deployment-spec.md](./deployment-spec.md).
+A system built on this blueprint can run entirely on hardware you control, such as a laptop, desktop or home server. It works fully offline and needs no cloud service. Cloud models, hosting and remote access are choices you can add, not things the system needs. See [deployment-spec.md](./deployment-spec.md).
 
 ---
 
 ## The parts
 
-Four components, two APIs, and three things outside the system.
+The blueprint defines four components, two APIs, and three things kept outside the system.
 
 <p align="center">
   <img src="../assets/readme-how-it-works.svg" alt="Interfaces connect through the Gateway API to the Gateway, which hands off to the Agent Loop. The Agent Loop calls models through the Model API and reaches Your Memory and other tools through tools. Auth checks every request." width="900" />

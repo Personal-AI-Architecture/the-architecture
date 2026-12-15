@@ -24,7 +24,7 @@ Rebuilding an open, user-owned AI network filters down across three layers:
 
 | Big-Picture Phase | What the **PAA Blueprint** Delivers | Blueprint Status |
 |---|---|---|
-| **1. Own** | Lock-in-free core foundation: 4 components, 2 APIs behind user-owned adapters, open-format Memory, conformance checks, 5 starter templates | **v1.0 Shipped** |
+| **1. Own** | Lock-in-free core foundation: 4 components, 2 APIs behind user-owned adapters, open-format Memory, conformance checks, TypeScript reference starter | **v1.1 Shipped** |
 | **2. Benefit** | Portable capability boundaries: adapter patterns & Memory rules for MCP, Agent Plugins, and Agent Skills open standards | **In Progress** |
 | **3. Connect** | Safe external-action boundaries: sandbox isolation for interactive apps, owner-controlled OAuth/credential broker spec, scoped agent permissions | **Next** |
 | **4. Earn** | Open interoperability profiles: capability discovery/verification, cross-system shared state with attribution, direct open commerce adapters | **Vision** |
@@ -32,22 +32,22 @@ Rebuilding an open, user-owned AI network filters down across three layers:
 
 ---
 
-## Phase 1: Own *(Blueprint v1.0 — Shipped)*
+## Phase 1: Own *(Blueprint v1.1 — Shipped)*
 
 **The problem PAA solves here:** Today's AI systems trap your context and workflows inside a vendor platform or a monolithic open-source codebase. Without durable individual ownership of the core system, nothing built on top stays free.
 
-**What PAA v1.0 delivers:**
+**What PAA v1.1 delivers:**
 - **Four isolated components:** *Your Memory*, *Agent Loop*, *Gateway*, and *Auth*.
 - **Your Memory at the center:** Stored in open formats with zero dependencies, readable and movable with ordinary tools even if you turn the AI off. Everything depends on Your Memory; Your Memory depends on nothing.
 - **Two open APIs behind user-owned adapters:** *Gateway API* and *Model API*—plus adapter conformance checks (`ARCH-23`) guaranteeing zero lock-in to any platform, vendor, open standard, or the architecture itself.
 - **Language-neutral contracts & conformance suite:** OpenAPI/JSON Schema contracts and automated tests proving an implementation swaps parts without code rewrites.
-- **Five starter templates:** Verified starting points in TypeScript, Python, Go, Rust, and Java.
-- **Reference proof:** [BrainDrive](https://github.com/BrainDriveAI/BrainDrive) (MIT-licensed, proving the v1.0 blueprint in a working system).
+- **Reference starter template:** Active TypeScript starter ([ts-architecture-template](https://github.com/Personal-AI-Architecture/ts-architecture-template)) with conformance checks and coding-agent workflow (earlier Python, Go, Rust, and Java v1.0 starters are currently private while development focuses on TypeScript).
+- **Reference proof:** [BrainDrive](https://github.com/BrainDriveAI/BrainDrive) (MIT-licensed, proving the blueprint in a working system).
 
 **Outside PAA's scope:** UI design, model opinions, hosting businesses, or end-user features.
 
 **Open questions to challenge:**
-- Are there hidden coupling points in v1.0's contracts or conformance checks that could still create subtle lock-in in real-world implementations?
+- Are there hidden coupling points in v1.1's contracts or conformance checks that could still create subtle lock-in in real-world implementations?
 - What is the cleanest multi-device sync boundary for Your Memory without forcing a proprietary cloud backend?
 
 ---
@@ -126,7 +126,7 @@ The open network is the project—and no single team has all the answers.
 
 - **Point your AI at this repo and roadmap** and tell us where our blueprint boundaries are wrong, what open standards or lock-in risks we missed, or what order you would change.
 - **Join the community & open standards research:** [personalaiarchitecture.org](https://personalaiarchitecture.org) · [PAA Community Forum](https://github.com/Personal-AI-Architecture/the-architecture/discussions)
-- **Explore the v1.0 blueprint:** [Architecture Overview](architecture/overview.md) · [Contracts](contracts/) · [Conformance Checks](conformance/) · [Language Templates](README.md#language-templates) · [Contributing Guide](CONTRIBUTING.md)
+- **Explore the v1.1 blueprint:** [Architecture Overview](architecture/overview.md) · [Contracts](contracts/) · [Conformance Checks](conformance/) · [Language Templates](README.md#language-templates) · [Contributing Guide](CONTRIBUTING.md)
 - **See the first reference implementation's concrete product roadmap:** [BrainDrive Roadmap](https://github.com/BrainDriveAI/BrainDrive/blob/main/ROADMAP.md)
 
 ---
