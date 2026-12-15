@@ -23,7 +23,7 @@ Not an app, and not a framework you install. A blueprint, plus a starter kit to 
 - **Contracts** ([`contracts/`](contracts/)): the interoperable OpenAPI and JSON Schema shapes, plus canonical examples. Adapters translate other formats at the PAA boundary.
 - **Conformance** ([`conformance/`](conformance/)): language-neutral checks and [proof routes by criterion](conformance/acceptance-criteria.md). Pin the specification revision and record what passed, failed or still needs proof.
 - **Outside adapters:** D201 requires an owned adapter, including a pass-through, for each active outside provider, foreign client format and external tool source. Native Gateway API clients and owner-controlled internal boundaries need no extra adapter; [ARCH-23](conformance/arch-tests.md#arch-23-outside-connections-cross-owned-adapters) states the check.
-- **Language templates:** active development focuses on **[ts-architecture-template](https://github.com/Personal-AI-Architecture/ts-architecture-template)** (TypeScript reference starter), passing the [shared conformance validator](https://github.com/Personal-AI-Architecture/paa-conformance-validator) and native checks. Earlier Python, Go, Rust and Java v1.0 starters are currently private while development focuses on TypeScript. Check the template's `paa.lock.json` against the latest release ([`v1.1`](https://github.com/Personal-AI-Architecture/the-architecture/releases/tag/v1.1)) before starting a new build; see [template readiness](maintainers/template-readiness-2026-10-23-followup.md) for historical v1.0 verification notes.
+- **Reference starter template:** **[ts-architecture-template](https://github.com/Personal-AI-Architecture/ts-architecture-template)** (TypeScript reference starter), passing the [shared conformance validator](https://github.com/Personal-AI-Architecture/paa-conformance-validator) and native checks. Check the template's `paa.lock.json` against the latest release ([`v1.1`](https://github.com/Personal-AI-Architecture/the-architecture/releases/tag/v1.1)) before starting a new build.
 
 ### Language templates
 
@@ -31,7 +31,7 @@ Not an app, and not a framework you install. A blueprint, plus a starter kit to 
 | --- | --- | --- |
 | TypeScript | [ts-architecture-template](https://github.com/Personal-AI-Architecture/ts-architecture-template) | **Active reference template** |
 
-Earlier Python, Go, Rust, and Java v1.0 starters are currently paused/private while development focuses on TypeScript. These are implementation starters, not qualified products. Each repository names the paths its tests exercise and the work needed for a complete deployment. Check its pin against PAA main before starting a new build.
+This is an implementation starter, not a qualified product — the repository names the paths its tests exercise and the work needed for a complete deployment. Check its pin against PAA main before starting a new build (or build in any language directly against the language-neutral contracts and conformance validator).
 
 Want to see a full worked example first? See [chat-with-my-docs-example](https://github.com/Personal-AI-Architecture/chat-with-my-docs-example) for an end-to-end local app built on the TypeScript template (with recorded interview, spec, build plan, source, and walkthrough). Historical v1.0 release verification notes live in [template readiness](maintainers/template-readiness-2026-10-23-followup.md).
 

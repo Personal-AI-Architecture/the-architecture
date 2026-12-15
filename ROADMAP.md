@@ -41,7 +41,7 @@ Rebuilding an open, user-owned AI network filters down across three layers:
 - **Your Memory at the center:** Stored in open formats with zero dependencies, readable and movable with ordinary tools even if you turn the AI off. Everything depends on Your Memory; Your Memory depends on nothing.
 - **Two open APIs behind user-owned adapters:** *Gateway API* and *Model API*—plus adapter conformance checks (`ARCH-23`) guaranteeing zero lock-in to any platform, vendor, open standard, or the architecture itself.
 - **Language-neutral contracts & conformance suite:** OpenAPI/JSON Schema contracts and automated tests proving an implementation swaps parts without code rewrites.
-- **Reference starter template:** Active TypeScript starter ([ts-architecture-template](https://github.com/Personal-AI-Architecture/ts-architecture-template)) with conformance checks and coding-agent workflow (earlier Python, Go, Rust, and Java v1.0 starters are currently private while development focuses on TypeScript).
+- **Reference starter template:** TypeScript starter ([ts-architecture-template](https://github.com/Personal-AI-Architecture/ts-architecture-template)) with conformance checks and coding-agent workflow.
 - **Reference proof:** [BrainDrive](https://github.com/BrainDriveAI/BrainDrive) (MIT-licensed, proving the blueprint in a working system).
 
 **Outside PAA's scope:** UI design, model opinions, hosting businesses, or end-user features.
