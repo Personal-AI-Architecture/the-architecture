@@ -126,7 +126,7 @@ The open network is the project—and no single team has all the answers.
 
 - **Point your AI at this repo and roadmap** and tell us where our blueprint boundaries are wrong, what open standards or lock-in risks we missed, or what order you would change.
 - **Join the community & open standards research:** [personalaiarchitecture.org](https://personalaiarchitecture.org) · [PAA Community Forum](https://github.com/Personal-AI-Architecture/the-architecture/discussions)
-- **Explore the v1.1 blueprint:** [Architecture Overview](architecture/overview.md) · [Contracts](contracts/) · [Conformance Checks](conformance/) · [Language Templates](README.md#language-templates) · [Contributing Guide](CONTRIBUTING.md)
+- **Explore the v1.1 blueprint:** [Architecture Overview](architecture/overview.md) · [Contracts](contracts/) · [Conformance Checks](conformance/) · [Starter Template](https://github.com/Personal-AI-Architecture/ts-architecture-template) · [Contributing Guide](CONTRIBUTING.md)
 - **See the first reference implementation's concrete product roadmap:** [BrainDrive Roadmap](https://github.com/BrainDriveAI/BrainDrive/blob/main/ROADMAP.md)
 
 ---
