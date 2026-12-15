@@ -11,37 +11,31 @@ We will soon rely on personal AI systems in every area of our lives. We should o
 </p>
 
 <p align="center">
-  <a href="https://personalaiarchitecture.org">Website</a> · <a href="ROADMAP.md">Roadmap</a> · <a href="#language-templates">Language templates</a> · <a href="https://github.com/Personal-AI-Architecture/the-architecture/discussions">Discussions</a>
+  <a href="https://personalaiarchitecture.org">Website</a> · <a href="ROADMAP.md">Roadmap</a> · <a href="https://github.com/Personal-AI-Architecture/ts-architecture-template">Starter template</a> · <a href="https://github.com/Personal-AI-Architecture/the-architecture/discussions">Discussions</a>
 </p>
 
 ## What this is
 
-Not an app, and not a framework you install. A blueprint, plus a starter kit to build from.
+The Personal AI Architecture (PAA) is a blueprint and starter kit for building user-owned AI systems, not an app or installable framework.
 
-- **The specification** ([`personal-ai-architecture-spec.md`](spec/personal-ai-architecture-spec.md)): what every PAA system must promise, including product stories, with [known gaps](spec/personal-ai-architecture-gaps.md) tracked separately.
-- **The architecture** ([`overview.md`](architecture/overview.md)): how the system works, its principles, decisions, component specifications, and explanatory background.
-- **Contracts** ([`contracts/`](contracts/)): the interoperable OpenAPI and JSON Schema shapes, plus canonical examples. Adapters translate other formats at the PAA boundary.
-- **Conformance** ([`conformance/`](conformance/)): language-neutral checks and [proof routes by criterion](conformance/acceptance-criteria.md). Pin the specification revision and record what passed, failed or still needs proof.
-- **Outside adapters:** D201 requires an owned adapter, including a pass-through, for each active outside provider, foreign client format and external tool source. Native Gateway API clients and owner-controlled internal boundaries need no extra adapter; [ARCH-23](conformance/arch-tests.md#arch-23-outside-connections-cross-owned-adapters) states the check.
-- **Language templates:** active development focuses on **[ts-architecture-template](https://github.com/Personal-AI-Architecture/ts-architecture-template)** (TypeScript reference starter), passing the [shared conformance validator](https://github.com/Personal-AI-Architecture/paa-conformance-validator) and native checks. Earlier Python, Go, Rust and Java v1.0 starters are currently private while development focuses on TypeScript. Check the template's `paa.lock.json` against the latest release ([`v1.1`](https://github.com/Personal-AI-Architecture/the-architecture/releases/tag/v1.1)) before starting a new build; see [template readiness](maintainers/template-readiness-2026-10-23-followup.md) for historical v1.0 verification notes.
+It includes:
 
-### Language templates
+- **Specification** ([`personal-ai-architecture-spec.md`](spec/personal-ai-architecture-spec.md)): Defines what every PAA system must deliver, with [known gaps](spec/personal-ai-architecture-gaps.md) tracked separately.
+- **Architecture** ([`overview.md`](architecture/overview.md)): Defines how PAA systems are structured — components, principles, and design decisions.
+- **Contracts** ([`contracts/`](contracts/)): Standard OpenAPI and JSON Schema definitions for interoperability.
+- **Conformance** ([`conformance/`](conformance/)): Tests and [evidence requirements](conformance/acceptance-criteria.md) for verifying compliance.
+- **Adapters** ([`ARCH-23`](conformance/arch-tests.md#arch-23-outside-connections-cross-owned-adapters)): Owner-controlled connections to external providers, clients, and tools.
+- **Reference Starter:** [TypeScript reference starter](https://github.com/Personal-AI-Architecture/ts-architecture-template) verified with the [shared conformance validator](https://github.com/Personal-AI-Architecture/paa-conformance-validator).
 
-| Language | Starter | Status |
-| --- | --- | --- |
-| TypeScript | [ts-architecture-template](https://github.com/Personal-AI-Architecture/ts-architecture-template) | **Active reference template** |
+**Getting started:** Start from the [TypeScript template](https://github.com/Personal-AI-Architecture/ts-architecture-template) (or inspect the worked example in [chat-with-my-docs-example](https://github.com/Personal-AI-Architecture/chat-with-my-docs-example)), verify its `paa.lock.json` against the latest release ([`v1.1`](https://github.com/Personal-AI-Architecture/the-architecture/releases/tag/v1.1)), and run the conformance tests.
 
-Earlier Python, Go, Rust, and Java v1.0 starters are currently paused/private while development focuses on TypeScript. These are implementation starters, not qualified products. Each repository names the paths its tests exercise and the work needed for a complete deployment. Check its pin against PAA main before starting a new build.
-
-Want to see a full worked example first? See [chat-with-my-docs-example](https://github.com/Personal-AI-Architecture/chat-with-my-docs-example) for an end-to-end local app built on the TypeScript template (with recorded interview, spec, build plan, source, and walkthrough). Historical v1.0 release verification notes live in [template readiness](maintainers/template-readiness-2026-10-23-followup.md).
-
-## How it works
+## How a PAA system works
 
 <p align="center">
   <img src="assets/readme-how-it-works.svg" alt="Interfaces connect through the Gateway API to the Gateway, which hands off to the Agent Loop. The Agent Loop calls models through the Model API and reaches Your Memory and other tools through tools. Auth checks every request." width="900">
 </p>
 
-Four components and two APIs:
+Every system built on this blueprint separates into four components and two APIs:
 
 | Part | What it does |
 |------|--------------|
@@ -60,7 +54,7 @@ Four components and two APIs:
 | See where PAA is headed | [Blueprint roadmap](ROADMAP.md) (five phases, open questions, and how open standards move through PAA) |
 | Explore open standards research | [open-standards-research](https://github.com/Personal-AI-Architecture/open-standards-research) (94-entry neutral catalog of open protocols and frameworks) |
 | Look up an unfamiliar term | [Decision glossary](maintainers/decision-glossary.md) |
-| Build from a tested starter | [Choose a language template](#language-templates) ([current-main status](maintainers/template-readiness-2026-10-23-followup.md)) |
+| Build from a tested starter | [ts-architecture-template](https://github.com/Personal-AI-Architecture/ts-architecture-template) (TypeScript reference starter) |
 | Follow a worked example | [chat-with-my-docs-example](https://github.com/Personal-AI-Architecture/chat-with-my-docs-example) (end-to-end local build on the TypeScript starter) |
 | Build with an AI coding agent | [AGENT.md](AGENT.md), [ts-architecture-template/AGENT.md](https://github.com/Personal-AI-Architecture/ts-architecture-template/blob/main/AGENT.md), and the [5-step agent prompt workflow](https://github.com/Personal-AI-Architecture/ts-architecture-template/blob/main/prompts/README.md) |
 | Build one component | Its [architecture spec](architecture/), [contracts](contracts/) and [conformance checks](conformance/) |
@@ -83,7 +77,7 @@ python3 conformance/runner.py
 
 ## Built on PAA
 
-[BrainDrive](https://braindrive.ai) is a personal AI assistant you own and control, built on all four PAA components by the team that wrote this architecture. Built something on PAA? [Share it in Discussions](https://github.com/Personal-AI-Architecture/the-architecture/discussions).
+[BrainDrive](https://github.com/BrainDriveAI/BrainDrive) ([braindrive.ai](https://www.braindrive.ai)) is an MIT-licensed personal AI system (currently in Developer Beta, extensible with Agent Plugins 1.0) built following this blueprint by the team that wrote it. Built something on PAA? [Share it in Discussions](https://github.com/Personal-AI-Architecture/the-architecture/discussions).
 
 ## Contributing
 
